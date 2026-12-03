@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ricardorickbony-lgtm.github.io/clinica-lais-torres/sitemap.xml
