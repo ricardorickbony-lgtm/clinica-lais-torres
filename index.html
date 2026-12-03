@@ -192,8 +192,8 @@
 
     /* ---------- Primeira dobra ---------- */
     .hero { position: relative; }
-    .hero-photo { position: relative; height: min(46vh, 420px); overflow: hidden; background: #E9E6E2; }
-    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+    .hero-photo { position: relative; height: clamp(360px, 52vh, 440px); overflow: hidden; background: #E9E6E2; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
     .hero-photo::after {
       content: ""; position: absolute; inset: auto 0 0 0; height: 45%;
       background: linear-gradient(to bottom, rgba(246,241,234,0) 0%, var(--ivory) 92%);
