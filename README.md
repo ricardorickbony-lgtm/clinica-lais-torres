@@ -42,7 +42,7 @@ landing-page-lais-torres/
 3. Vá em **Editar Perfil** > **Informações de Contato** > **Website**.
 4. Insira a URL final da Landing Page com parâmetro UTM de rastreamento:
    ```
-   https://seudominio.com.br/?utm_source=google_maps&utm_medium=organic&utm_campaign=gbp_listing
+   https://dralaistorres.com.br/?utm_source=google_maps&utm_medium=organic&utm_campaign=gbp_listing
    ```
    *Vantagem:* Você poderá ver no Google Analytics exatamente quantas mensagens e agendamentos vieram diretamente de quem encontrou a ficha no Google Maps!
 
